@@ -13,7 +13,7 @@ jobs:
     steps:
       - name: Create a release
         id: create_release
-        uses: actions/create-release@v3
+        uses: softprops/action-gh-release@v3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
