@@ -3,6 +3,7 @@ name: Create Release Builds
 on:
   push:
     tags:
+      workflow_dispatch:
       - "v.*.*.*" # matches v.1.0.1 etc
 jobs:
   once:
