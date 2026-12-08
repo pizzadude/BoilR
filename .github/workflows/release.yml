@@ -2,11 +2,11 @@ name: Create Release Builds
 
 on:
   push:
-    tags:
-      - "v.*.*.*" # matches v.1.0.1 etc
+    branches:
+      - main
 jobs:
   once:
-    name: Create GitHub release
+    if: contains(github.event.head_commit.message, 'runbuild')
     runs-on: ubuntu-latest
     outputs:
       upload_url: ${{ steps.create_release.outputs.upload_url }}
